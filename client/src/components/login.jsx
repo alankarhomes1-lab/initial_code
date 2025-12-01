@@ -70,7 +70,7 @@ function Login() {
 
   return (
     <div className="login-container">
-      <p>uday</p>
+      <p>uday Kiran</p>
       {/* <div className="left">
         <img src={logo} alt="Alankar Homes" className="welcome-image" />
       </div> */}
